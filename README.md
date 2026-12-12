@@ -46,7 +46,7 @@ CC BY-SA 4.0 already requires credit. If you fork, copy, translate, adapt, or re
 
 > "OneReligion / La Vía Común" by Yuliam (EdinssonAriza), https://github.com/EdinssonAriza/onereligion, licensed under CC BY-SA 4.0.
 
-Indicate if you made changes, and keep the same license for adaptations. A GitHub fork shows "forked from" automatically, but that notice alone does not replace this attribution if the material is published elsewhere. Details in [`NOTICE`](NOTICE).
+Indicate if you made changes, and keep the same license for adaptations. A GitHub fork shows "forked from" automatically, but that notice alone does not replace this attribution if the material is published elsewhere. The license is granted **worldwide**; enforcement is territorial. Details in [`NOTICE`](NOTICE).
 
 ## License
 
@@ -102,7 +102,7 @@ CC BY-SA 4.0 ya exige el crédito. Si haces un *fork*, copias, traduces, adaptas
 
 > «OneReligion / La Vía Común» de Yuliam (EdinssonAriza), https://github.com/EdinssonAriza/onereligion, bajo licencia CC BY-SA 4.0.
 
-Indica si hiciste cambios y mantén la misma licencia para las adaptaciones. Un *fork* de GitHub muestra «forked from» automáticamente, pero ese aviso no reemplaza esta atribución si el material se publica fuera de GitHub. Detalles en [`NOTICE`](NOTICE).
+Indica si hiciste cambios y mantén la misma licencia para las adaptaciones. Un *fork* de GitHub muestra «forked from» automáticamente, pero ese aviso no reemplaza esta atribución si el material se publica fuera de GitHub. La licencia se concede **a nivel mundial**; la ejecución es territorial. Detalles en [`NOTICE`](NOTICE).
 
 ### Licencia
 
